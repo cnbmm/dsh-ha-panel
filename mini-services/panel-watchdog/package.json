@@ -1,0 +1,9 @@
+{
+  "name": "panel-watchdog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel heartbeat guardian — restarts the Next.js dev server when it stops answering (double-fork restart, OOM-aware).",
+  "scripts": {
+    "dev": "bun --hot index.ts"
+  }
+}

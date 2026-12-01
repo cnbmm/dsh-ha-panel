@@ -1,0 +1,9 @@
+{
+  "name": "root-guardian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root guardian — watches ALL services (dev server, dsh, panel-watchdog, ws-relay), revives the dead, and is itself supervised by the Next.js instrumentation (adopt-or-spawn) plus the external cron agent.",
+  "scripts": {
+    "dev": "bun index.ts"
+  }
+}
